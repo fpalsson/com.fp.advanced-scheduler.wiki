@@ -4,7 +4,7 @@
 
 There are a few main ideas that gave life to this app:
 * To easily be able to schedule things that should happen in your Homey system. 
-* To avoid having MANY different flows with different times as triggers jut because you want something to several times every day.
+* To avoid having MANY different flows with different times as triggers just because you want something happen to several times every day.
 * To avoid having even more or unnecessarily complex flows if you want different behaviour on different days of the week.
 * Having a uniform way to setup scheduled events no matter if it is based on fixed time or solar events.
 
