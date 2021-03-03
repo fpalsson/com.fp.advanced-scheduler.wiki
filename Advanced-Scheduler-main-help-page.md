@@ -1,6 +1,4 @@
-# Main help page
-
-## The purpose of the app
+# The purpose of the app
 
 There are a few main ideas that gave life to this app:
 * To easily be able to schedule things that should happen in your Homey system. 
@@ -8,14 +6,14 @@ There are a few main ideas that gave life to this app:
 * To avoid having even more or unnecessarily complex flows if you want different behaviour on different days of the week.
 * Having a uniform way to setup scheduled events no matter if it is based on fixed time or solar events.
 
-## Overall function of the app
+# Overall function of the app
 In the app you setup rules of when different things shall happen. 
 
 The meaning of "when" in this context is two things. When to trigger flows, and to change values of tags.
 
 The meaning of "different things" in this context is: what should happen in the flows. This is controlled by how the flows are setup AND the values of the tags mentioned in the row above this.  
 
-## Structure of settings
+# Structure of settings
 
 Below is an overview of the structure of a schedule as defined in the app. The app can contain many schedules.
 
@@ -36,8 +34,8 @@ The tag definitions in the schedule is simply a way to communicate with the "out
 
 After setting up tag definitions in the schedule, they can be added in the schedule events. When a schedule event is created all the tags defined in that schedule is automagically added to the schedule event. For every tag in the schedule event you set a value. This value (or these values if multiple tags are used) will be set by the app when the schedule event triggers.
 
-## Scenarios and examples
-### Scenario 1
+# Scenarios and examples
+## Scenario 1
 **Turn lamp or other on/off device on/off at regular times, in this scenario turn on at 19:00 and turn off at 07:00 every day.**
 
 Solution: 
@@ -52,7 +50,7 @@ Solution:
 
 _This can all seem excessive, it could be accomplished with two simple flows, but the power of the app will be shown in the comming scenarios._
 
-### Scenario 2
+## Scenario 2
 **Turn lamp or other on/off device on/off at solar triggered times (with offsets if desired), in this scenario turn on at sunset and turn off at sunrise every day.**
 
 Solution: 
@@ -62,7 +60,7 @@ Solution:
 
 _This can all seem excessive, it could be accomplished with two flows using the Sun Event app, but the power of the app will be shown in the comming scenarios._
 
-### Scenario 3 
+## Scenario 3 
 **Turn lamp or other on/off device on or off at solar triggered times (with offsets if desired) and have it turned off during part of the night, in this scenario turn on at sunset and turn off at sunrise every day. Also have turned off between 23:00 and 05:00. **
 
 Solution: 
@@ -73,7 +71,7 @@ Solution:
 
 _This could be accomplished with two more flows (for a total of four flows) and times to trigger, so the power of the app is starting to show._
 
-### Scenario 4
+## Scenario 4
 **Turn lamp or other on/off device on/off at regular times, different times for different days of week. **
 
 Solution:
@@ -91,7 +89,7 @@ Solution:
 1. Add a If-cards of type "Logic is true/yes" (unsure about the English translation). Browse for the tag called "Lights on during breakfast - On".
 1. Add one or more Then-cards that does what you want when to turn the light on, and one or more Else-cards to turn off.
 
-### Scenario 5, alternative 1
+## Scenario 5, alternative 1
 **Turn lamp or other on/off device on/off at regular times AND dim dimmable device at the same time, different times for different days of week. **
 
 Solution:
@@ -103,7 +101,7 @@ Solution:
 
 _The drawback of this is that you need two action cards for dimming as we have "Then/Else" logic._
 
-### Scenario 5, alternative 2
+## Scenario 5, alternative 2
 **Turn lamp or other on/off device on/off at regular times AND dim dimmable device at the same time, different times for different days of week. **
 
 Solution:
@@ -116,7 +114,7 @@ _The drawback of this is that you need an additional flow for dimable devices, b
 
 **As you see, you can create VERY complex schedules easily with this app, without the need of complex flows.**
 
-## Details
+# Details
 
 It is totally possible to have tags defined in a schedule that are not used in the schedule events. The tag values for a specific tag will only be changed if there is a tag added to that schedule event. Perhaps you only want to change a specific tag value in some of the events. In that case simply removed the tags in question with the trashcan button.
 
