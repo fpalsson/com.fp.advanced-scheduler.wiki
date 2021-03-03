@@ -61,7 +61,7 @@ Solution:
 _This can all seem excessive, it could be accomplished with two flows using the Sun Event app, but the power of the app will be shown in the comming scenarios._
 
 ## Scenario 3 
-**Turn lamp or other on/off device on or off at solar triggered times (with offsets if desired) and have it turned off during part of the night, in this scenario turn on at sunset and turn off at sunrise every day. Also have turned off between 23:00 and 05:00. **
+**Turn lamp or other on/off device on or off at solar triggered times (with offsets if desired) and have it turned off during part of the night, in this scenario turn on at sunset and turn off at sunrise every day. Also have turned off between 23:00 and 05:00.**
 
 Solution: 
 1. Expand the **schedule** created in scenario 1 and 2. 
@@ -72,7 +72,7 @@ Solution:
 _This could be accomplished with two more flows (for a total of four flows) and times to trigger, so the power of the app is starting to show._
 
 ## Scenario 4
-**Turn lamp or other on/off device on/off at regular times, different times for different days of week. **
+**Turn lamp or other on/off device on/off at regular times, different times for different days of week.**
 
 Solution:
 1. Create a new schedule, call it "Lights on during breakfast" for example. 
@@ -90,7 +90,7 @@ Solution:
 1. Add one or more Then-cards that does what you want when to turn the light on, and one or more Else-cards to turn off.
 
 ## Scenario 5, alternative 1
-**Turn lamp or other on/off device on/off at regular times AND dim dimmable device at the same time, different times for different days of week. **
+**Turn lamp or other on/off device on/off at regular times AND dim dimmable device at the same time, different times for different days of week.**
 
 Solution:
 1. Open schedule created in scenario 4
@@ -102,7 +102,7 @@ Solution:
 _The drawback of this is that you need two action cards for dimming as we have "Then/Else" logic._
 
 ## Scenario 5, alternative 2
-**Turn lamp or other on/off device on/off at regular times AND dim dimmable device at the same time, different times for different days of week. **
+**Turn lamp or other on/off device on/off at regular times AND dim dimmable device at the same time, different times for different days of week.**
 
 Solution:
 1. Open schedule created in scenario 4
