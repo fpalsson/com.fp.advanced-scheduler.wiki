@@ -27,10 +27,10 @@ Schedule
      | 
      -- Contains schedule events (zero or more)
              |
-             -- Contains tag setters (zero or more from tag definitions above)
+             -- Contains tags with values to be set (zero or more from tag definitions above)
 ```
 
-So a schedule can contain tag definitions (more on that soon) and schedule events. Each schedule event represents a time in the schedule. This time can be fixed or based on solar events (sunset, sunrise and so on). A schedule event also has info on what day of the week it is active. That can be everyting from zero days (which doesn't really make sense) to all seven days per week in every combination you want.
+So a schedule can contain tag definitions (more on that topic soon) and schedule events. Each schedule event represents a time in the schedule. This time can be fixed or based on solar events (sunset, sunrise and so on). A schedule event also has info on what day of the week it is active. That can be everyting from zero days (which doesn't really make sense) to all seven days per week in every combination you want.
 
 The tag definitions in the schedule is simply a way to communicate with the "outside world" and make it possible to control flows. You define tags with a type (boolean, numeric or string) and give them a meaningful name.
 
@@ -41,13 +41,14 @@ After setting up tag definitions in the schedule, they can be added in the sched
 **Turn lamp or other on/off device on/off at regular times, in this scenario turn on at 19:00 and turn off at 07:00 every day.**
 Solution: 
 1. Create a new schedule, call it "Weekly night lights on" for example. 
-1. Add a **tag** to **tag definitions** of type boolean, call it "On". 
+1. Add a **tag** of type boolean to **tag definitions**, call it "On". 
 1. Add A new **schedule event**. Edit it and set the time to 19:00. Click Close.
 1. Set **tag value** to true. 
 1. Repeat the process for a new **schedule event**, but set the time to 07:00 and the tag value to false.
 1. Create a flow with "when card" Advanced Scheduler -> Schedule triggered. Select "Weekly night lights on" in the card.
 1. Add an if-card of type "Logic is true/yes" (unsure about the English translation). Browse for the tag/tag called "Weekly night on - On".
 1. Add a Then-card that does what you want to turn the light on, and an Else-card to turn off.
+
 _This can all seem excessive, it could be accomplished with two simple flows, but the power of the app will be shown in the comming scenarios._
 
 ### Scenario 2
@@ -56,15 +57,17 @@ Solution:
 1. Expand the **schedule** created in scenario 1 above. 
 1. Click the edit button for both **schedule events**.
 1. Update the time to type **solar** and select **sunset/sunrise** respectively. Add offset if desired.
+
 _This can all seem excessive, it could be accomplished with two flows using the Sun Event app, but the power of the app will be shown in the comming scenarios._
 
 ### Scenario 3 
-**Turn lamp or other on/off device on/off at solar triggered times (with offsets if desired) and have it turned off during part of the night, in this scenario turn on at sunset and turn off at sunrise every day. Also have turned off between 23:00 and 05:00. **
+**Turn lamp or other on/off device on or off at solar triggered times (with offsets if desired) and have it turned off during part of the night, in this scenario turn on at sunset and turn off at sunrise every day. Also have turned off between 23:00 and 05:00. **
 Solution: 
 1. Expand the **schedule** created in scenario 1 and 2. 
 1. Add two new **schedule events**. 
 1. Set **trigger time** to 23:00 and 05:00 respectively. 
-1. Set **tag values** to false/true respectively.
+1. Set the **tag** On value to false/true respectively.
+
 _This could be accomplished with two more flows (for a total of four flows) and times to trigger, so the power of the app is starting to show._
 
 ### Scenario 4
@@ -90,6 +93,7 @@ _This could be accomplished with two more flows (for a total of four flows) and 
 1. For all schedule events created in scenario 4, add tag "Dimval" and set desired dim values (by now you should know how to do that).
 1. Go back to flow created in scenario 4.
 1. Add one or more Then-card for dimming lights, and one or more Else-card to dimming as well. Use the tag **Lights on during breakfast - DimVal** as an argument in the cards.
+
 _The drawback of this is that you need two action cards for dimming as we have "Then/Else" logic._
 
 ### Scenario 5, alternative 2
@@ -101,7 +105,7 @@ _The drawback of this is that you need two action cards for dimming as we have "
 * Add one or more Then-cards that dims devices. Select the tag **Lights on during breakfast - DimVal** as an argument to the card. 
 _The drawback of this is that you need an additional flow for dimable devices, but you only need one action card in the flow, as opposed to two needed cards in alternative 1._
 
-As you see, you can create VERY complex schedules easily with this app, without the need of complex flows.
+**As you see, you can create VERY complex schedules easily with this app, without the need of complex flows.**
 
 ## Details
 
