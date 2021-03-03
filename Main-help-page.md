@@ -105,6 +105,7 @@ _The drawback of this is that you need two action cards for dimming as we have "
 
 ### Scenario 5, alternative 2
 **Turn lamp or other on/off device on/off at regular times AND dim dimmable device at the same time, different times for different days of week. **
+
 Solution:
 1. Open schedule created in scenario 4
 1. Do steps in alternative 1 until it is time for the flow part.
