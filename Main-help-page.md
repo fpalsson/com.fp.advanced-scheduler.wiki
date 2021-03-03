@@ -39,6 +39,7 @@ After setting up tag definitions in the schedule, they can be added in the sched
 ## Scenarios and examples
 ### Scenario 1
 **Turn lamp or other on/off device on/off at regular times, in this scenario turn on at 19:00 and turn off at 07:00 every day.**
+
 Solution: 
 1. Create a new schedule, call it "Weekly night lights on" for example. 
 1. Add a **tag** of type boolean to **tag definitions**, call it "On". 
@@ -53,6 +54,7 @@ _This can all seem excessive, it could be accomplished with two simple flows, bu
 
 ### Scenario 2
 **Turn lamp or other on/off device on/off at solar triggered times (with offsets if desired), in this scenario turn on at sunset and turn off at sunrise every day.**
+
 Solution: 
 1. Expand the **schedule** created in scenario 1 above. 
 1. Click the edit button for both **schedule events**.
@@ -62,6 +64,7 @@ _This can all seem excessive, it could be accomplished with two flows using the 
 
 ### Scenario 3 
 **Turn lamp or other on/off device on or off at solar triggered times (with offsets if desired) and have it turned off during part of the night, in this scenario turn on at sunset and turn off at sunrise every day. Also have turned off between 23:00 and 05:00. **
+
 Solution: 
 1. Expand the **schedule** created in scenario 1 and 2. 
 1. Add two new **schedule events**. 
@@ -72,6 +75,8 @@ _This could be accomplished with two more flows (for a total of four flows) and 
 
 ### Scenario 4
 **Turn lamp or other on/off device on/off at regular times, different times for different days of week. **
+
+Solution:
 1. Create a new schedule, call it "Lights on during breakfast" for example. 
 1. Define a tag of type boolean, call it "On". 
 1. Add A new schedule event. Edit it and set the time to 06:00. Select weekdays (Mo-Fr) in the selection dropdown. Click Close. 
@@ -88,6 +93,8 @@ _This could be accomplished with two more flows (for a total of four flows) and 
 
 ### Scenario 5, alternative 1
 **Turn lamp or other on/off device on/off at regular times AND dim dimmable device at the same time, different times for different days of week. **
+
+Solution:
 1. Open schedule created in scenario 4
 1. Add a new tag definition of type number, call it "Dimval". 
 1. For all schedule events created in scenario 4, add tag "Dimval" and set desired dim values (by now you should know how to do that).
@@ -98,11 +105,12 @@ _The drawback of this is that you need two action cards for dimming as we have "
 
 ### Scenario 5, alternative 2
 **Turn lamp or other on/off device on/off at regular times AND dim dimmable device at the same time, different times for different days of week. **
-* Open schedule created in scenario 4
-* Do steps in alternative 1 until it is time for the flow part.
-* Now create a new flow with trigger card Advanced Scheduler -> Schedule triggered. Select "Lights on during breakfast" in the card.
-* Call the flow for example "Lights dim during breakfast".
-* Add one or more Then-cards that dims devices. Select the tag **Lights on during breakfast - DimVal** as an argument to the card. 
+Solution:
+1. Open schedule created in scenario 4
+1. Do steps in alternative 1 until it is time for the flow part.
+1. Now create a new flow with trigger card Advanced Scheduler -> Schedule triggered. Select "Lights on during breakfast" in the card.
+1. Call the flow for example "Lights dim during breakfast".
+1. Add one or more Then-cards that dims devices. Select the tag **Lights on during breakfast - DimVal** as an argument to the card. 
 _The drawback of this is that you need an additional flow for dimable devices, but you only need one action card in the flow, as opposed to two needed cards in alternative 1._
 
 **As you see, you can create VERY complex schedules easily with this app, without the need of complex flows.**
