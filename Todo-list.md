@@ -1,0 +1,12 @@
+
+* Ask someone to do formal checks of code, as this is my first ever TypeScript/Javascript adventure. Review of code from a semantics perspective. 
+* Create a task in VS Code that transpiles TS automatically and then does "npm run build" from settings-src folder and then "homey app run" from root folder
+* Make sure debugging works.
+* Add error handling in relevant places.
+* Refactor websettings into containerclasses (possible namechange also), now that webpack makes modules with export usable.
+* Adding monthly shedule.
+* Adding conditional ScheduleItems (trigger at sunrise if it is before/after fixed time).
+* Add possibility to add "predefined" schedules with some basic templates of dimvalues and/or onoff events.
+* Make sure the HTML GUI for editing settings is user friendly and looking nice. Most things are ok now, but things can always be improved.
+* Implement a visual representation of a schedule that is clickable to enter edit GUI.
+* LOTS AND LOTS OF TESTING.
