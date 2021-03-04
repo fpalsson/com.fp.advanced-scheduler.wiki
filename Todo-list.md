@@ -11,7 +11,7 @@
 * Adding possible random offset.
 * Implement a visual representation of a schedule that is clickable to enter edit GUI.
 
-* Development/building
+# Development/building
 * Create a task in VS Code that transpiles TS automatically and then does "npm run build" from settings-src folder and then "homey app run" from root folder
 * Make sure debugging works.
 
