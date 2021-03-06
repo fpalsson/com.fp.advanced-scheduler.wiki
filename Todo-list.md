@@ -4,7 +4,8 @@
 * Refactor websettings into containerclasses (possible namechange also), now that webpack makes modules with export usable.
 
 # Functions
-* Adding monthly shedule.
+* Adding monthly shedule. This will be done based on RRULE algorithm/library. 
+* Updating to SDK 3.
 * Adding conditional ScheduleItems/events  (trigger at sunrise if it is before/after fixed time).
 * Add possibility to add "predefined" schedules with some basic templates of dimvalues and/or onoff events.
 * Make sure the HTML GUI for editing settings is user friendly and looking nice. Most things are ok now, but things can always be improved.
