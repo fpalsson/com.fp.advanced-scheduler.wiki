@@ -18,3 +18,7 @@
 
 # Testing
 * LOTS AND LOTS OF TESTING.
+
+# Requests (will be moved to other sections above after investigation)
+* Possibility to postpone upcomming event.
+* Possibility to skip upcomming event. 
