@@ -9,6 +9,7 @@
 * Make sure the HTML GUI for editing settings is user friendly and looking nice. Most things are ok now, but things can always be improved.
 * Implement a visual representation of a schedule that is clickable to enter edit GUI.
 * Flow cards for checking state of schedule, flow cards for changing state of schedule.
+* Make it possible to duplicate schedules.
 
 # Development/building
 * Make sure debugging works.
@@ -19,6 +20,8 @@
 # Requests (will be moved to other sections above after investigation)
 * Possibility to postpone upcomming event.
 * Possibility to skip upcomming event. 
+
+# Possible ideas
 
 
 # These are done
