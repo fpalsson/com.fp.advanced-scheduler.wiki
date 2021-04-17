@@ -20,6 +20,7 @@
 # Requests (will be moved to other sections above after investigation)
 * Possibility to postpone upcomming event.
 * Possibility to skip upcomming event. 
+* Clever first of/last of UI that only allows fixed time if main trigger is solar and vice versa.
 
 # Possible ideas
 
