@@ -10,7 +10,9 @@
 * Add possibility to add "predefined" schedules with some basic templates of dimvalues and/or onoff events.
 * Make sure the HTML GUI for editing settings is user friendly and looking nice. Most things are ok now, but things can always be improved.
 * Implement a visual representation of a schedule that is clickable to enter edit GUI.
-* Make it possible to duplicate schedules.
+* Make it possible to duplicate/copy schedules.
+* Implement a tab showing the remaining triggers for the day.
+* Implement a tab showing triggers during any day of the year (use a slider to change between all 365 days of year?)
 
 # Development/building
 * Make sure debugging works.
