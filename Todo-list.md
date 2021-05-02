@@ -13,6 +13,9 @@
 * Make it possible to duplicate/copy schedules.
 * Implement a tab showing the remaining triggers for the day.
 * Implement a tab showing triggers during any day of the year (use a slider to change between all 365 days of year?)
+* Add Morning Golden Hour Start and Evening Golden Hour End (-4 deg) as it is not exactly limited by dusk according to MOST sources).
+* Add Blue Hour (between -8 to -4 degrees). 
+* Add Astronomical dusk/dawn (-18 degrees).  
 
 # Development/building
 * Make sure debugging works.
