@@ -12,10 +12,6 @@
 * Implement a visual representation of a schedule that is clickable to enter edit GUI.
 * Make it possible to duplicate/copy schedules.
 * Implement a tab showing the remaining triggers for the day.
-* Implement a tab showing triggers during any day of the year (use a slider to change between all 365 days of year?)
-* Add Morning Golden Hour Start and Evening Golden Hour End (-4 deg) as it is not exactly limited by dusk according to MOST sources).
-* Add Blue Hour (between -8 to -4 degrees). 
-* Add Astronomical dusk/dawn (-18 degrees).  
 
 # Development/building
 * Make sure debugging works.
@@ -27,6 +23,7 @@
 * Possibility to postpone upcomming event.
 * Possibility to skip upcomming event. 
 * Clever first of/last of UI that only allows fixed time if main trigger is solar and vice versa.
+* Copy/paste of schedule events. Most likely it will be a duplication.
 
 # Possible ideas
 
@@ -36,3 +33,7 @@
 * Adding conditional ScheduleItems/events  (trigger at sunrise if it is before/after fixed time).
 * Adding possible random offset.
 * Create a task in VS Code that transpiles TS automatically and then does "npm run build" from settings-src folder and then "homey app run" from root folder
+* Implement a tab showing triggers during any day of the year (use a slider to change between all 365 days of year?)
+* Add Morning Golden Hour Start and Evening Golden Hour End (-4 deg) as it is not exactly limited by dusk according to MOST sources).
+* Add Blue Hour (between -8 to -4 degrees). 
+* Add Astronomical dusk/dawn (-18 degrees).  
