@@ -24,6 +24,7 @@
 * Possibility to skip upcomming event. 
 * Clever first of/last of UI that only allows fixed time if main trigger is solar and vice versa.
 * Copy/paste of schedule events. Most likely it will be a duplication.
+* Trigger schedule based on sensor values (lux).
 
 # Possible ideas
 
