@@ -1,7 +1,7 @@
 
 Build steps (needs more work):
 
-install needed stuff (npm install)
+install needed stuff (npm install in root folder and settings-src)
 
 transpile TypeScript (tsc)
 
