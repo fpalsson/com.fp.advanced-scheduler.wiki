@@ -6,7 +6,7 @@
 * Using message ID’s for translation
 * Flow cards for checking state of schedule, flow cards for changing state of schedule.
 * Adding monthly shedule. This will be done based on RRULE algorithm/library. 
-* Updating to SDK 3.
+* Updating to SDK 3, ongoing, soon done.
 * Add possibility to add "predefined" schedules with some basic templates of dimvalues and/or onoff events.
 * Make sure the HTML GUI for editing settings is user friendly and looking nice. Most things are ok now, but things can always be improved.
 * Implement a visual representation of a schedule that is clickable to enter edit GUI.
